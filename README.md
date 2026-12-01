@@ -1,5 +1,7 @@
 # Distributed Wagering Processor
 
+Projeto desenvolvido como teste técnico para participar de um processo seletivo e conquistar uma vaga de backend.
+
 ## O que é
 
 Um serviço que recebe apostas, ganhos e estornos de vários provedores de jogos e mantém correto o saldo de cada carteira (*wallet*), junto com um extrato que nunca é alterado (*ledger*).
